@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+pyvenv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Data
+data/processed/*.parquet
+data/raw/*.parquet
+
+# Streamlit secrets
+.streamlit/
+
+# Linter/formatter cache
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Python packaging
+*.egg-info/
+.eggs/
+dist/
+build/
